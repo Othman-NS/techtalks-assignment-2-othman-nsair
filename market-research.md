@@ -17,12 +17,14 @@ My goal is therefore to develop a strong JavaScript/TypeScript full-stack founda
 
 I analyzed 10 real Full-Stack or closely related Full-Stack Developer listings from LinkedIn and Wellfound.
 
-#	Company	Role	Location	Experience	Main Requirements
-1	The ARK Networks	Full-Stack Developer (Backend-leaning)	Beirut, Lebanon	~2+ years	Node.js, Express, PostgreSQL, Prisma, React, Git, REST APIs, testing
-2	Hired	Fullstack Developer (React/Node.js)	Remote / EMEA	Associate	React, Node.js, Express, PostgreSQL/MongoDB, Git, REST APIs, CI/CD, testing
-3	Alphametic Services and Technologies	React / Node.js Developer	Lebanon – Remote	3+ years	React, React Native, Node.js, JavaScript/TypeScript, REST/GraphQL, Redux, Git, CI/CD
-4	BruntWork	Full-Stack Developer	Philippines / Remote	3–5 years	React, TypeScript, Node.js, Express, PostgreSQL, REST APIs, Git, SQL
-5	OneImaging	Full Stack Software Engineer	Miami, USA	4+ years	TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, REST, AWS, testing
+| # | Company | Role | Location | Experience | Core Skills | Nice-to-Have |
+|---|---|---|---|---|---|---|
+| 1 | The ARK Networks | Full-Stack Developer (Backend-leaning) | Beirut, Lebanon | 2+ years | Node.js, Express, PostgreSQL, Prisma, React, Git, REST APIs, Testing | TypeScript, Docker, Cloud, Redis |
+| 2 | Hired | Fullstack Developer (React/Node.js) | Remote / EMEA | Associate | React, Node.js, Express, PostgreSQL/MongoDB, Git, REST APIs | CI/CD, Testing |
+| 3 | Alphametic Services and Technologies | React / Node.js Developer | Lebanon / Remote | 3+ years | React, Node.js, JavaScript/TypeScript, REST, GraphQL, Redux, Git | React Native, AI/LLM |
+| 4 | BruntWork | Full-Stack Developer | Remote | 3–5 years | React, TypeScript, Node.js, Express, PostgreSQL, REST APIs, Git, SQL | Cloud, SaaS Architecture |
+| 5 | OneImaging | Full Stack Software Engineer | Miami, USA | 4+ years | TypeScript, React, Next.js, Node.js, Express, PostgreSQL, MongoDB, REST | AWS, Testing, Security |
+
 
 #	Listing 1 – The ARK Networks
 
@@ -59,26 +61,27 @@ The role also emphasizes REST APIs, authentication and authorization, testing, r
 
 The research shows a strong pattern around the JavaScript/TypeScript full-stack ecosystem.
 
-Frequency Analysis
-Skill / Technology	Times Mentioned	Priority
-React	10/10	Very High
-Node.js	10/10	Very High
-TypeScript	9/10	Very High
-REST APIs	8/10	Very High
-Git / GitHub	7/10	High
-PostgreSQL / SQL	7/10	High
-Testing	7/10	High
-CI/CD	6/10	High
-Cloud platforms	6/10	High
-GraphQL	5/10	Medium
-Next.js	4/10	Medium
-Docker	3/10	Medium
-AWS specifically	4/10	Medium
-Prisma / ORM	3/10	Medium
-Redis / caching	1/10	Lower
-Kubernetes	1/10	Lower
-AI/LLM experience	3/10	Emerging
-Essential Skills
+## Frequency Analysis
+
+| Skill / Technology | Times Mentioned | Priority |
+|---|---:|---|
+| React | 10/10 | Very High |
+| Node.js | 10/10 | Very High |
+| TypeScript | 9/10 | Very High |
+| REST APIs | 8/10 | Very High |
+| Git / GitHub | 7/10 | High |
+| PostgreSQL / SQL | 7/10 | High |
+| Testing | 7/10 | High |
+| CI/CD | 6/10 | High |
+| Cloud Platforms | 6/10 | High |
+| GraphQL | 5/10 | Medium |
+| Next.js | 4/10 | Medium |
+| AWS | 4/10 | Medium |
+| Docker | 3/10 | Medium |
+| Prisma / ORM | 3/10 | Medium |
+| AI / LLM Experience | 3/10 | Emerging |
+| Redis | 1/10 | Lower |
+| Kubernetes | 1/10 | Lower |
 
 The strongest requirements are:
 
