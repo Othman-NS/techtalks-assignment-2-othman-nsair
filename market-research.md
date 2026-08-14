@@ -1,11 +1,11 @@
-#	TechTalks Full-Stack Bootcamp
 #	Assignment 2 – Industry Market Research & Career Roadmap
 
-Target Role: Full-Stack Developer
-Research Date: August 14, 2026
+**Target Role:** Full-Stack Developer
+
+**Research Date:** August 14, 2026
 
 # Chosen Niche
-Full-Stack Development
+**Full-Stack Development**
 
 I chose Full-Stack Development as my target career path because it combines frontend and backend development and allows a developer to build complete web applications from the user interface to the database and server.
 
