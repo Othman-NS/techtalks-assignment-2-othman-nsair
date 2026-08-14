@@ -62,3 +62,32 @@ Responsive design
 Skills Demonstrated
 
 This project demonstrates real-world CRUD operations, relational databases, API design, authentication, frontend development, backend development, and deployment.
+
+Project 3 – Real-Time Support Dashboard
+Description
+
+Build a customer-support platform where users can communicate with support agents and agents can manage conversations through a dashboard.
+
+Technologies
+React / Next.js
+TypeScript
+Node.js
+PostgreSQL
+REST APIs
+WebSockets
+Git
+Testing
+Docker
+Features
+User accounts
+Support tickets
+Real-time messaging
+Agent dashboard
+Ticket status
+Search
+Notifications
+Role-based access
+Analytics dashboard
+Skills Demonstrated
+
+This project would demonstrate more advanced Full-Stack skills, including real-time communication, backend architecture, databases, authentication, testing, and containerization.
