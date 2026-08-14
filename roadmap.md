@@ -1,6 +1,6 @@
-**Six-Month Learning Roadmap**
+# **Six-Month Learning Roadmap**
 
-**Month 1 – Strengthen Frontend Foundations**
+# **Month 1 – Strengthen Frontend Foundations**
 Goals
 Strengthen HTML and CSS
 Master modern JavaScript
@@ -21,7 +21,7 @@ Deliverable
 
 Build a responsive React + TypeScript dashboard and publish it on GitHub.
 
-Month 2 – React and Next.js
+# Month 2 – React and Next.js
 Goals
 Become comfortable building production-style frontend applications
 Learn Next.js
@@ -39,7 +39,7 @@ Deliverable
 
 Build a complete Next.js application with authentication-style flows, reusable components, responsive design, and API integration.
 
-Month 3 – Backend Development
+# Month 3 – Backend Development
 Goals
 Build real backend services
 Understand API architecture
@@ -59,7 +59,7 @@ Deliverable
 
 Create a Node.js/Express REST API connected to a frontend application.
 
-Month 4 – Databases and Full-Stack Integration
+# Month 4 – Databases and Full-Stack Integration
 Goals
 Become comfortable with relational databases
 Connect frontend, backend, and database
@@ -80,7 +80,7 @@ Build a complete full-stack application using:
 
 Next.js + TypeScript + Node.js + PostgreSQL + Prisma
 
-Month 5 – Testing, Deployment and Cloud
+# Month 5 – Testing, Deployment and Cloud
 Goals
 Learn how production applications are tested and deployed
 Improve code quality
@@ -100,7 +100,7 @@ Deliverable
 
 Deploy a full-stack application and configure an automated CI/CD workflow.
 
-Month 6 – Portfolio and Job Preparation
+# Month 6 – Portfolio and Job Preparation
 Goals
 Create employer-focused projects
 Improve GitHub
